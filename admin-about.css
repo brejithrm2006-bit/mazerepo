@@ -1,0 +1,177 @@
+* { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Arial, sans-serif;
+      background: #0b3c5d;
+      color: #fff;
+      min-height: 100vh;
+    }
+    header {
+      background: rgba(255,255,255,0.96);
+      color: #163b73;
+      padding: 14px 20px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    header a {
+      color: #163b73;
+      text-decoration: none;
+      font-size: 13px;
+      margin-left: 10px;
+    }
+    main {
+      max-width: 1050px;
+      margin: 24px auto 32px;
+      padding: 0 18px;
+    }
+    h1 { font-size: 22px; margin-bottom: 10px; }
+    .section-card {
+      background: rgba(0,0,0,0.55);
+      border-radius: 10px;
+      padding: 16px;
+      margin-bottom: 18px;
+    }
+    label {
+      display: block;
+      font-size: 13px;
+      margin-bottom: 4px;
+    }
+    input[type="text"],
+    textarea {
+      width: 100%;
+      padding: 7px 9px;
+      border-radius: 6px;
+      border: 1px solid #ccc;
+      margin-bottom: 8px;
+      font-size: 13px;
+      color: #222;
+    }
+    textarea {
+      min-height: 70px;
+      resize: vertical;
+    }
+    input[type="file"] {
+      margin-bottom: 6px;
+      font-size: 13px;
+    }
+    button {
+      padding: 8px 14px;
+      border-radius: 999px;
+      border: none;
+      cursor: pointer;
+      background: #ffd54f;
+      color: #163b73;
+      font-size: 13px;
+      font-weight: 600;
+    }
+    .message { font-size: 13px; color: #c8e6c9; margin-bottom: 6px; }
+    .errors { font-size: 13px; color: #ff8a80; margin-bottom: 6px; }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-top: 6px;
+      font-size: 13px;
+      background: rgba(0,0,0,0.35);
+    }
+    th, td {
+      border: 1px solid rgba(255,255,255,0.2);
+      padding: 6px 8px;
+      text-align: left;
+    }
+    th { background: rgba(0,0,0,0.6); }
+
+    .img-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 12px;
+      margin-top: 8px;
+      margin-bottom: 12px;
+    }
+    .img-slot {
+      border: 1px solid rgba(255,255,255,0.2);
+      border-radius: 8px;
+      padding: 8px;
+      font-size: 12px;
+      background: rgba(0,0,0,0.35);
+    }
+    .img-slot strong {
+      display: block;
+      margin-bottom: 4px;
+    }
+    .img-preview {
+      display: flex;
+      gap: 8px;
+      margin-bottom: 6px;
+    }
+    .img-preview img {
+      width: 70px;
+      height: 70px;
+      object-fit: cover;
+      border-radius: 4px;
+      border: 1px solid #ccc;
+      background:#fff;
+    }
+    .img-preview .placeholder {
+      width: 70px;
+      height: 70px;
+      border: 1px dashed #ccc;
+      border-radius: 4px;
+      font-size: 11px;
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      color:#999;
+      background:#fff;
+      text-align:center;
+      padding:2px;
+    }
+    .section-label {
+      margin-top: 14px;
+      font-size: 14px;
+      font-weight: 600;
+      border-top: 1px solid rgba(255,255,255,0.25);
+      padding-top: 10px;
+    }
+    .delete-flag {
+      margin-top: 4px;
+      font-size: 12px;
+      color: #ffccbc;
+    }
+    .delete-flag input {
+      margin-right: 4px;
+    }
+
+    .owner-box {
+      margin-top: 16px;
+      padding-top: 12px;
+      border-top: 1px solid rgba(255,255,255,0.35);
+    }
+    .owner-row {
+      display: grid;
+      grid-template-columns: minmax(0,1.7fr) minmax(0,1.3fr);
+      gap: 16px;
+      margin-top: 8px;
+    }
+    .owner-photo-preview {
+      margin-bottom: 8px;
+    }
+    .owner-photo-preview img {
+      width: 90px;
+      height: 90px;
+      object-fit: cover;
+      border-radius: 50%;
+      border: 2px solid #ffd54f;
+      background:#fff;
+      display:block;
+    }
+    .small-note {
+      font-size: 11px;
+      color: #ffe082;
+      margin-top: 2px;
+    }
+    @media (max-width: 800px) {
+      .owner-row {
+        grid-template-columns: minmax(0,1fr);
+      }
+    }

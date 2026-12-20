@@ -1,0 +1,25 @@
+.admin-section-heading-tight { font-size:16px;margin-bottom:4px; }
+.admin-media-label { font-size:11px;margin-bottom:2px; }
+.admin-section-heading-spaced { font-size:16px;margin:16px 0 4px; }
+.admin-owner-photo-placeholder { width:90px;height:90px;border-radius:50%; }
+.admin-margin-top-12 { margin-top:12px; }
+.admin-faq-editor-card { border:1px solid rgba(255,255,255,0.3); padding:8px; border-radius:6px; margin-bottom:8px; }
+.admin-field-width-70 { width:70px; }
+.admin-small-copy { font-size:13px; }
+.admin-margin-top-18 { margin-top:18px; }
+.admin-inline-form { display:inline; }
+.admin-form-heading { font-size:16px;margin-bottom:8px; }
+.admin-form-helper { font-size:12px;margin-bottom:6px; }
+.admin-existing-media-hidden { display:none;margin-top:4px; }
+.admin-media-upload-note { font-size:11px;margin-bottom:8px;color:#eee; }
+.admin-cancel-edit-hidden { display:none;margin-left:8px; }
+.admin-section-divider { border:none;border-top:1px solid rgba(255,255,255,0.2);margin:8px 0; }
+.admin-margin-top-10 { margin-top:10px; }
+.admin-section-heading { font-size:16px;margin-bottom:6px; }
+.admin-textarea-min-height { min-height:60px; }
+.admin-field-width-60 { width:60px; }
+.admin-subheading-spaced { font-size:14px;margin-top:10px; }
+.admin-column-width-20 { width:20%; }
+.admin-column-width-15 { width:15%; }
+.admin-column-width-10 { width:10%; }
+.admin-image-placeholder { width:70px;height:70px;border:1px dashed #ccc;border-radius:4px;font-size:11px;display:flex;align-items:center;justify-content:center;color:#999;background:#fff; }
